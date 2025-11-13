@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "userType": "standard",
+      "expectedBehavior": "Puede acceder y ver productos normalmente"
+    },
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "userType": "locked",
+      "expectedBehavior": "Usuario bloqueado - no puede iniciar sesión"
+    },
+    {
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "userType": "problem",
+      "expectedBehavior": "Puede acceder pero tiene comportamiento problemático"
+    }
+  ],
+  "validations": {
+    "loginPage": {
+      "title": "Swag Labs",
+      "loginButtonText": "LOGIN"
+    },
+    "productsPage": {
+      "title": "PRODUCTS",
+      "minimumProducts": 1,
+      "expectedProductsCount": 6
+    }
+  },
+  "testConfig": {
+    "implicitWait": 10,
+    "explicitWait": 15,
+    "pageLoadTimeout": 30
+  }
+}
